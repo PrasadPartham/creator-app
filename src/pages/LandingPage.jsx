@@ -27,6 +27,10 @@ function LandingPage({ onOpenAuth, onPreviewDashboard }) {
             I've created this website for the assignment purpose,
             please check all the functions and features of this website
             thank you !
+            <br />
+            <br />use these dummy credentials incase of speed login to dashboard
+            <br />"anyaa@example.com"
+            <br />"Creator@123"
           </p>
 
           {/* Buttons */}
@@ -41,12 +45,12 @@ function LandingPage({ onOpenAuth, onPreviewDashboard }) {
             </button>
 
             {/* the dashboard preview button */}
-            <button
-                onClick={onPreviewDashboard}
-                className="rounded-md border border-gray-300 px-6 py-3 text-sm font-medium text-gray-800 transition hover:bg-gray-100"
-                >
-                Preview Dashboard →
-            </button>
+            {/* <button
+              onClick={onPreviewDashboard}
+              className="rounded-md border border-gray-300 px-6 py-3 text-sm font-medium text-gray-800 transition hover:bg-gray-100"
+            >
+              Preview Dashboard →
+            </button> */}
 
           </div>
         </div>
@@ -54,9 +58,11 @@ function LandingPage({ onOpenAuth, onPreviewDashboard }) {
         {/* Image Placeholder */}
         <div className="w-full max-w-[1000px] aspect-[2.18/1] mx-auto mt-4 bg-[#d9d9d9] flex justify-center items-center max-md:aspect-[1.5/1]">
 
-          <span className="text-[#999999] text-[11px] tracking-[0.5px]">
-            IMAGE PLACEHOLDER
-          </span>
+          <img
+            src="/landing-hero.png"
+            alt="Woman developer working in a noir-inspired workspace"
+            className="w-full h-full object-cover rounded-2xl"
+          />
 
         </div>
 
